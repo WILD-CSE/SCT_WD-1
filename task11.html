@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #333;
+  text-align: center;
+  color: #00adb0;
+  height: 2000px;
+}
+
+#navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #555;
+  transition: background-color 0.3s ease;
+  z-index: 1000;
+}
+
+#navbar.scrolled {
+  background-color: #00adb0;
+  font-style: italic;
+  font-weight:bold;
+}
+
+#navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-around;
+}
+
+#navbar ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  transition: background-color 0.3s ease;
+}
+
+#navbar ul li a:hover {
+  background-color: #777;
+  border-radius: 5px;
+}
+section{
+    position: relative;
+    top:100px;
+    margin: 2rem;
+    padding:1em;
+    background-color: #2b2828;
+    border-radius: 50px;
+    box-shadow:#00adb0 5px 5px 5px 5px;
+}
+    </style>
+</head>
+<body>
+  <nav id="navbar">
+    <ul>
+      <li><a href="#Home">Home</a></li>
+      <li><a href="#About">About</a></li>
+      <li><a href="#Service">Services</a></li>
+      <li><a href="#Contact">Contact</a></li>
+    </ul>
+  </nav>
+<section id="Home">
+<h1>Welcome...</h1>
+<p>Scroll Down...</p>
+</section>
+<section id="About">
+  <h1>About me...</h1>
+  <p style="height: 200px;">Scroll Down...</p>
+</section>
+<section id="Service">
+  <h1>Services</h1>
+  <p style="height: 200px;">Scroll Down...</p>
+</section>
+<section id="Contact">
+  <h1>Contacts</h1>
+  <p style="height: 200px;">Scroll Down...</p>
+</section>
+  <script>
+    window.addEventListener('scroll', function () {
+  const navbar = document.getElementById('navbar');
+  if (window.scrollY > 50) {
+    navbar.classList.add('scrolled');
+  } else {
+    navbar.classList.remove('scrolled');
+  }
+});
+  </script>
+</body>
+</html>
